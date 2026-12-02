@@ -2,12 +2,12 @@ catalogMode: prefer
 
 catalog:
   '@effect/sql-pg': 4.1.7
-  '@effect/tsgo': 0.73.7
+  '@effect/tsgo': 0.74.1
   '@testcontainers/postgresql': 12.2.2
   '@types/node': 26.6.11
   '@types/pg': 8.23.1
   '@yieldkit/logger': ^0.3.0
-  '@yieldkit/oxlint-config': 0.6.0
+  '@yieldkit/oxlint-config': 0.6.1
   effect: 4.1.7
   node-pg-migrate: ~9.0.0
   pg: ^8.23.1
@@ -29,18 +29,18 @@ allowBuilds:
   protobufjs: false
   ssh2: false
 minimumReleaseAgeExclude:
-  - '@yieldkit/oxlint-config@0.6.0'
+  - '@yieldkit/oxlint-config@0.6.1'
   - 'cross-spawn@7.1.2'
   - '@yieldkit/logger@0.3.0'
   - 'effect@4.1.7'
   - '@effect/sql-pg@4.1.7'
-  - '@effect/tsgo@0.73.7'
+  - '@effect/tsgo@0.74.1'
   - 'vitest@5.1.2'
-  - '@effect/tsgo-darwin-arm64@0.73.7'
-  - '@effect/tsgo-darwin-x64@0.73.7'
-  - '@effect/tsgo-linux-arm64@0.73.7'
-  - '@effect/tsgo-linux-arm@0.73.7'
-  - '@effect/tsgo-linux-x64@0.73.7'
-  - '@effect/tsgo-win32-arm64@0.73.7'
-  - '@effect/tsgo-win32-x64@0.73.7'
+  - '@effect/tsgo-darwin-arm64@0.74.1'
+  - '@effect/tsgo-darwin-x64@0.74.1'
+  - '@effect/tsgo-linux-arm64@0.74.1'
+  - '@effect/tsgo-linux-arm@0.74.1'
+  - '@effect/tsgo-linux-x64@0.74.1'
+  - '@effect/tsgo-win32-arm64@0.74.1'
+  - '@effect/tsgo-win32-x64@0.74.1'
   - '@types/node@26.6.11'
