@@ -9,13 +9,15 @@ catalog:
   '@yieldkit/logger': ^0.3.0
   '@yieldkit/oxlint-config': 0.6.1
   effect: 4.1.7
-  node-pg-migrate: ~9.0.0
+  node-pg-migrate: ~9.0.1
   pg: ^8.23.1
   typescript: ^7.0.2
   vite: npm:@voidzero-dev/vite-plus-core@8.3.8001
   vite-plus: 1.8.0
   vitest: 5.1.2
 overrides:
+  glob@<14.0.6: '^14.0.6'
+  minimatch@>=7.0.0 <11.0.8: '^11.0.8'
   vite@*: 'catalog:'
   vitest@*: 'catalog:'
 peerDependencyRules:
