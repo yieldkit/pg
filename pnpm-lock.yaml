@@ -214,8 +214,8 @@ catalogs:
       specifier: 4.1.7
       version: 4.1.7
     '@effect/tsgo':
-      specifier: 0.74.1
-      version: 0.74.1
+      specifier: 0.74.4
+      version: 0.74.4
     '@testcontainers/postgresql':
       specifier: 12.2.2
       version: 12.2.2
@@ -272,7 +272,7 @@ importers:
         version: 4.1.7(effect@4.1.7)
       '@effect/tsgo':
         specifier: 'catalog:'
-        version: 0.74.1
+        version: 0.74.4
       '@testcontainers/postgresql':
         specifier: 'catalog:'
         version: 12.2.2(bare-buffer@3.7.3)
@@ -284,7 +284,7 @@ importers:
         version: 8.23.1
       '@yieldkit/oxlint-config':
         specifier: 'catalog:'
-        version: 0.6.1(@effect/tsgo@0.74.1)(oxlint@1.94.0(vite-plus@1.8.0(@types/node@26.6.11)(jiti@2.7.0)(typescript@7.0.2)(yaml@2.9.1)))(tsrs@7.1.0-beta.tsrs4)(vite-plus@1.8.0(@types/node@26.6.11)(jiti@2.7.0)(typescript@7.0.2)(yaml@2.9.1))
+        version: 0.6.1(@effect/tsgo@0.74.4)(oxlint@1.94.0(vite-plus@1.8.0(@types/node@26.6.11)(jiti@2.7.0)(typescript@7.0.2)(yaml@2.9.1)))(tsrs@7.1.0-beta.tsrs4)(vite-plus@1.8.0(@types/node@26.6.11)(jiti@2.7.0)(typescript@7.0.2)(yaml@2.9.1))
       effect:
         specifier: 'catalog:'
         version: 4.1.7
@@ -335,43 +335,43 @@ packages:
     peerDependencies:
       effect: ^4.1.7
 
-  '@effect/tsgo-darwin-arm64@0.74.1':
-    resolution: {integrity: sha512-t4+bXeD8Fzesm2achI/SX3N5K3bId6SFXpOc3fxdmXBASLu0pPAuZlOK6hsI3bsUvezrf3UmixU7Q718Tllveg==}
+  '@effect/tsgo-darwin-arm64@0.74.4':
+    resolution: {integrity: sha512-oQ4Y8v+LuJuEg0FcYqyIPgQpWRX4a/IwWn7Qzc6ZsHysGpbyu/X0q4RRAnSEee6Ayys+Vq5/YrW9xqzyJ/fZOg==}
     cpu: [arm64]
     os: [darwin]
 
-  '@effect/tsgo-darwin-x64@0.74.1':
-    resolution: {integrity: sha512-+3D6yNaIfJHG/6c61uWZFO7251NUoJ0bDWr/sC3r0bxJMF1UvejRKszpyaFtHx7cMUCzMiD9sYOR9ZZYxm6NOg==}
+  '@effect/tsgo-darwin-x64@0.74.4':
+    resolution: {integrity: sha512-eiBrnrnNdhNgnbOvGUJVw2jF6eooMEXNQ82E9tmDnXXIBOrU8eOlaE6motKGj25OmjvWCKu2kE5Hs7P5FJym/Q==}
     cpu: [x64]
     os: [darwin]
 
-  '@effect/tsgo-linux-arm64@0.74.1':
-    resolution: {integrity: sha512-OVoAOPJM9owq6Jiq73iS5FqDN+iZDoslSvwJVeRq5r3YY+l6KyCstcQUCB+UD0lSJNp70KG1Homp//Q0k0slig==}
+  '@effect/tsgo-linux-arm64@0.74.4':
+    resolution: {integrity: sha512-RrYJ5zquWqjj9QTTPvFPVjcMbBJwmFfkyqbFmDHNHjpZVNUhZZyUeyLFu29nlszHHU6gr43i5P+0GIKPoHEHaA==}
     cpu: [arm64]
     os: [linux]
 
-  '@effect/tsgo-linux-arm@0.74.1':
-    resolution: {integrity: sha512-zBsN6/14tqRngM1VTouEmbf7GzoOCZfyWKxl43MoZ7wvXHPWhgg9aShWUSAHRBtATrCGun7CYoRCjCHs1tBPgA==}
+  '@effect/tsgo-linux-arm@0.74.4':
+    resolution: {integrity: sha512-U8t2ZhEbkoO1dlUqgzxcuD7g9sc1jvVwLAfo8Xzt1io+I7jR+2zaDRuMT0if2KJG1xTsRs0E2QbpY9Kzl1qE9w==}
     cpu: [arm]
     os: [linux]
 
-  '@effect/tsgo-linux-x64@0.74.1':
-    resolution: {integrity: sha512-XeFR22rFGNkHX7IEJOqML99J/MvwLzcxrpPtkU049LjAdeuCzf9ELBm6hxXPoT711YQ3p4rGP1blv0gOUfBCog==}
+  '@effect/tsgo-linux-x64@0.74.4':
+    resolution: {integrity: sha512-Gpl2Lnx6TSdcZXPkgFLQW7TQd66tzLf8AEBMS/H/uA6YIxSWFRFYpQnDAhhcxaTLkLY478T+ZBC+c5ULhXiHVw==}
     cpu: [x64]
     os: [linux]
 
-  '@effect/tsgo-win32-arm64@0.74.1':
-    resolution: {integrity: sha512-et6/D25yBf+emYWRRxZeIqYtSAhMr1Z924UqbbQmLXhIGl5fW0kAviMrjs6y8vnp2D4mxAQv/jNSzBK2ISNFdw==}
+  '@effect/tsgo-win32-arm64@0.74.4':
+    resolution: {integrity: sha512-Owm1ISwB5qx7qitzXcuMOuoOgUGsYfzTiuK+eS0Z3OCRmdW/YICKYdF7CDmh4RzA3kjYuaf1xK2gnepdOKWTzg==}
     cpu: [arm64]
     os: [win32]
 
-  '@effect/tsgo-win32-x64@0.74.1':
-    resolution: {integrity: sha512-QK/FVrXElIXQlVyQFxFPFly2bobOZEfUILhoesyQf5xc4eHlxszD6JdskSjA1pLZYsFmcE+EH5uND//+J0Yn8g==}
+  '@effect/tsgo-win32-x64@0.74.4':
+    resolution: {integrity: sha512-tvHVEwAV73h2w3DcRx6J3Lov40NZ5Vv1azeebU8jIVCa0mf/yO2w7PdSDr5Wv6biWsmZfkXiu7z5QKEY1mY6uA==}
     cpu: [x64]
     os: [win32]
 
-  '@effect/tsgo@0.74.1':
-    resolution: {integrity: sha512-SGfx5zK3mMRDxe5Meli8saW07eQPJTwPhUgFsZ+8uNqWLuHoCHK7Xc2Mv0VWc2X0Z/0YDgwdvwx6bgAsxqxPtw==}
+  '@effect/tsgo@0.74.4':
+    resolution: {integrity: sha512-9z1FnAE+opu3XRHOF0f79/4ajdUTdXGimOfKS18YJnEMfXngykp5tZpBkS3T4JcDIO8Jt0ouoZ4ZFlbuLrlqog==}
     hasBin: true
 
   '@grpc/grpc-js@1.14.7':
@@ -2116,36 +2116,36 @@ snapshots:
     dependencies:
       effect: 4.1.7
 
-  '@effect/tsgo-darwin-arm64@0.74.1':
+  '@effect/tsgo-darwin-arm64@0.74.4':
     optional: true
 
-  '@effect/tsgo-darwin-x64@0.74.1':
+  '@effect/tsgo-darwin-x64@0.74.4':
     optional: true
 
-  '@effect/tsgo-linux-arm64@0.74.1':
+  '@effect/tsgo-linux-arm64@0.74.4':
     optional: true
 
-  '@effect/tsgo-linux-arm@0.74.1':
+  '@effect/tsgo-linux-arm@0.74.4':
     optional: true
 
-  '@effect/tsgo-linux-x64@0.74.1':
+  '@effect/tsgo-linux-x64@0.74.4':
     optional: true
 
-  '@effect/tsgo-win32-arm64@0.74.1':
+  '@effect/tsgo-win32-arm64@0.74.4':
     optional: true
 
-  '@effect/tsgo-win32-x64@0.74.1':
+  '@effect/tsgo-win32-x64@0.74.4':
     optional: true
 
-  '@effect/tsgo@0.74.1':
+  '@effect/tsgo@0.74.4':
     optionalDependencies:
-      '@effect/tsgo-darwin-arm64': 0.74.1
-      '@effect/tsgo-darwin-x64': 0.74.1
-      '@effect/tsgo-linux-arm': 0.74.1
-      '@effect/tsgo-linux-arm64': 0.74.1
-      '@effect/tsgo-linux-x64': 0.74.1
-      '@effect/tsgo-win32-arm64': 0.74.1
-      '@effect/tsgo-win32-x64': 0.74.1
+      '@effect/tsgo-darwin-arm64': 0.74.4
+      '@effect/tsgo-darwin-x64': 0.74.4
+      '@effect/tsgo-linux-arm': 0.74.4
+      '@effect/tsgo-linux-arm64': 0.74.4
+      '@effect/tsgo-linux-x64': 0.74.4
+      '@effect/tsgo-win32-arm64': 0.74.4
+      '@effect/tsgo-win32-x64': 0.74.4
 
   '@grpc/grpc-js@1.14.7':
     dependencies:
@@ -2617,12 +2617,12 @@ snapshots:
     dependencies:
       effect: 4.1.7
 
-  '@yieldkit/oxlint-config@0.6.1(@effect/tsgo@0.74.1)(oxlint@1.94.0(vite-plus@1.8.0(@types/node@26.6.11)(jiti@2.7.0)(typescript@7.0.2)(yaml@2.9.1)))(tsrs@7.1.0-beta.tsrs4)(vite-plus@1.8.0(@types/node@26.6.11)(jiti@2.7.0)(typescript@7.0.2)(yaml@2.9.1))':
+  '@yieldkit/oxlint-config@0.6.1(@effect/tsgo@0.74.4)(oxlint@1.94.0(vite-plus@1.8.0(@types/node@26.6.11)(jiti@2.7.0)(typescript@7.0.2)(yaml@2.9.1)))(tsrs@7.1.0-beta.tsrs4)(vite-plus@1.8.0(@types/node@26.6.11)(jiti@2.7.0)(typescript@7.0.2)(yaml@2.9.1))':
     dependencies:
       '@cloudflare/oxlint-config': 0.2.0(oxlint@1.94.0(vite-plus@1.8.0(@types/node@26.6.11)(jiti@2.7.0)(typescript@7.0.2)(yaml@2.9.1)))(tsrs@7.1.0-beta.tsrs4)(vite-plus@1.8.0(@types/node@26.6.11)(jiti@2.7.0)(typescript@7.0.2)(yaml@2.9.1))
       vite-plus: 1.8.0(@types/node@26.6.11)(jiti@2.7.0)(typescript@7.0.2)(yaml@2.9.1)
     optionalDependencies:
-      '@effect/tsgo': 0.74.1
+      '@effect/tsgo': 0.74.4
     transitivePeerDependencies:
       - eslint
       - eslint-plugin-perfectionist
