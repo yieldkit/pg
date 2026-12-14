@@ -154,6 +154,7 @@ describe('checkReadiness', () => {
     expect(readiness.pool.min).toBeLessThanOrEqual(readiness.pool.max);
     expect(Number.isInteger(readiness.pool.acquiring)).toBe(true);
     expect(readiness.pool.acquiring).toBeGreaterThanOrEqual(0);
+    expect(readiness.pool.acquiring).toBeLessThanOrEqual(readiness.pool.max);
     expect(readiness.pool.idle + readiness.pool.used).toBeGreaterThanOrEqual(1);
   });
 
