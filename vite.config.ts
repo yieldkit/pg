@@ -38,9 +38,8 @@ export default defineConfig({
     ignorePatterns: [...oxlintConfig.ignorePatterns, ...ignoredPatterns],
     rules: {
       ...oxlintConfig.rules,
-      // `SqlClient`, `SqlError` and `@effect/sql-pg` live in Effect's unstable modules; this package
-      // builds on them by design, so its `effect` and `@effect/sql-pg` peer ranges (`~4.1.7`) only
-      // admit patch releases of the minor version it is tested against.
+      // The PostgreSQL layers use `effect/sql` and `@effect/sql-pg`. The peer ranges admit patch
+      // releases of the tested minor version.
       'effecttsgo/unstable-api-usage': 'off',
     },
     overrides: [

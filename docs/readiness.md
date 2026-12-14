@@ -14,7 +14,7 @@ const health = checkReadiness().pipe(
 );
 ```
 
-It returns `{ latencyMs, attempts, pool }`. `latencyMs` runs from the first probe to the answer, retries included, on the monotonic clock. `pool` is `PgClient.poolStats`: `idle`, `used`, `pending`, `min` and `max`.
+It returns `{ latencyMs, attempts, pool }`. `latencyMs` runs from the first probe to the answer, retries included, on the monotonic clock. The `pool` snapshot comes from `PgClient.poolStats`. `idle` and `used` count acquired connections, `acquiring` counts connection acquisitions in progress, and `pending` counts waiting borrowers. `min` and `max` are the configured pool size bounds.
 
 ## Options
 
