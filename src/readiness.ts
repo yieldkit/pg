@@ -47,7 +47,9 @@ export type PgReadiness = {
   readonly attempts: number;
 
   /**
-   * Pool occupancy after the probe: `idle`, `used`, `pending`, `min` and `max` connections.
+   * Pool snapshot after the probe. `idle` and `used` count acquired connections, `acquiring` counts
+   * connection acquisitions in progress, and `pending` counts waiting borrowers. `min` and `max`
+   * are the configured pool size bounds.
    */
   readonly pool: Pool.Stats;
 };
