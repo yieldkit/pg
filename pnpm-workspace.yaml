@@ -3,7 +3,7 @@ catalogMode: prefer
 catalog:
   '@effect/sql-pg': 4.2.1
   '@effect/tsgo': 0.78.0
-  '@testcontainers/postgresql': 12.2.2
+  '@testcontainers/postgresql': 12.2.3
   '@types/node': 26.6.12
   '@types/pg': 8.23.1
   '@yieldkit/logger': ^0.4.0
