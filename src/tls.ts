@@ -184,10 +184,7 @@ export const pgTlsOptions = (mode: PgTlsMode, host: string, ca?: string): PgTlsO
  */
 const isProductionEnv: Effect.Effect<boolean> = Config.option(Config.String('NODE_ENV')).pipe(
   Effect.map((env) =>
-    Option.match(env, {
-      onNone: () => false,
-      onSome: (value) => PRODUCTION_ENVS.has(value.trim().toLowerCase()),
-    }),
+    Option.exists(env, (value) => PRODUCTION_ENVS.has(value.trim().toLowerCase())),
   ),
   Effect.catchTag('ConfigError', () => Effect.succeed(false)),
 );

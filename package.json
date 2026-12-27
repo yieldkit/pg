@@ -1,6 +1,6 @@
 {
   "name": "@yieldkit/pg",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "PostgreSQL for Effect on @effect/sql-pg: a checked, logged pool, TLS, LISTEN/NOTIFY, advisory locks, readiness and SQL migrations.",
   "keywords": [
     "advisory-lock",
@@ -82,7 +82,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.29.0",
+      "version": "12.30.1",
       "onFail": "download"
     }
   },
