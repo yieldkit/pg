@@ -111,6 +111,9 @@ describe('warnIfTlsDisabledInProduction', () => {
     const prod = await runWarning('disable', { NODE_ENV: 'PROD' });
     expect(logMessages(production)).toEqual(['pg.client.tls_disabled']);
     expect(logMessages(prod)).toEqual(['pg.client.tls_disabled']);
+    expect(logMessages(await runWarning('disable', { NODE_ENV: ' PROD ' }))).toEqual([
+      'pg.client.tls_disabled',
+    ]);
     expect(production[0]?.level).toBe('WARN');
     expect(JSON.stringify(production)).toContain('PG_SSL_MODE=verify-full');
   });
