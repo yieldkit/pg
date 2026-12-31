@@ -1,7 +1,7 @@
 catalogMode: prefer
 
 catalog:
-  '@effect/sql-pg': 4.2.1
+  '@effect/sql-pg': 4.2.2
   '@effect/tsgo': 0.79.0
   '@testcontainers/postgresql': 12.2.3
   '@types/node': 26.6.12
